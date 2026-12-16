@@ -8,13 +8,12 @@ jobs:
         steps:
             - name: welcome message
               run: echo "My First Workslow"
-            
-            - name: list files
-              run: ls
               
             - name: Checkout Repo
               uses: actions/checkout@v7
 
-              
-           # - name: read file
-           #   run: cat 
+            - name: List files
+              run: ls  
+
+            - name: read file
+              run: cat  README.md
