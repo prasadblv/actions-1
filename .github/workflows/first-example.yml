@@ -12,5 +12,9 @@ jobs:
             - name: list files
               run: ls
               
-            #- name: read file
-            #  run: cat README.md
+            - name: Checkout Repo
+              uses: actions/checkout@v7
+
+              
+           # - name: read file
+           #   run: cat 
